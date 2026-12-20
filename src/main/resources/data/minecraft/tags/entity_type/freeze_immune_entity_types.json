@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "supernatural:thrall",
+    "supernatural:wight",
+    "supernatural:revenant_lich",
+    "supernatural:scourge"
+  ]
+}
