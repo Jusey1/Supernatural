@@ -4,7 +4,7 @@
     {
       "weight": 4,
       "element": {
-        "location": "supernatural:dungeon/hallway/lich_hallway_01",
+        "location": "supernatural:dungeon/hallway/dungeon_lich_hallway_01",
         "processors": "minecraft:empty",
         "projection": "rigid",
         "element_type": "minecraft:single_pool_element"
